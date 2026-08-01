@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+:root {
+  --background: #F6F6F6;
+  --custom-black:#111110;
+  --custom-green:#78FC90;
+  --custom-blue:#4d74b3;
+
+  --primary: #ffffff;     
+  --secondary: #3b82f6;  
+
+  --sidebar:#F6F6F6;
+  --hover:#7b92b8;
+  --table-header:#334155;
+  --main-text:#283c6f;
+  --button:#4d74b3;
+
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+   /* Tailwind usable colors */
+   --color-cblack: var(--custom-black);
+   --color-cgreen: var(--custom-green);
+   --color-logoblue: var(--custom-blue);
+
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+
+  --color-sidebar: var(--sidebar);
+  --color-hover: var(--hover);
+  --color-table-header: var(--table-header);
+  --color-main-text: var(--main-text);
+  --color-button: var(--button);
+
+  /* ===== Breakpoints (MIN-width) ===== */
+--breakpoint-xs: 480px;      /* mobile */
+--breakpoint-xs-sm: 540px;   /* between xs and sm */
+--breakpoint-sm: 640px;      /* mobile large */
+--breakpoint-md: 768px;      /* iPad portrait */
+--breakpoint-md-lg: 900px;    /* between md and lg */
+--breakpoint-ipad: 1024px;   /* iPad landscape */
+--breakpoint-laptop: 1200px; /* small laptop */
+--breakpoint-lg: 1280px;     /* laptop */
+--breakpoint-xl: 1536px;     /* desktop */
+}
+
+/* @media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+} */
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+html, body {
+  height: 100%;
+  height: 100dvh;
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
+.horizontal-theme-scroll {
+    scrollbar-width: thin !important;
+    scrollbar-color: #3b82f6 #F9FBF9 !important;
+}
+
+.horizontal-theme-scroll::-webkit-scrollbar {
+    height: 10px !important;
+    display: block !important;
+}
+
+.horizontal-theme-scroll::-webkit-scrollbar-track {
+    background: #F9FBF9 !important;
+    border-radius: 4px;
+}
+
+.horizontal-theme-scroll::-webkit-scrollbar-thumb {
+    background: #3b82f6 !important;
+    border-radius: 4px;
+    border: 2px solid #F9FBF9;
+}
+
+/* Global Scrollbar */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #1E293B; border-radius: 999px; }
+
+* { scrollbar-width: thin; scrollbar-color: #1E293B transparent; }
